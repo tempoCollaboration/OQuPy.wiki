@@ -1,3 +1,7 @@
+In addition to
+[the issues on github](https://github.com/tempoCollaboration/OQuPy/issues)
+we here list further todos ...
+
 ### major
 * link with QuTiP objects
 * ensure physical density matrices in Pauli basis
