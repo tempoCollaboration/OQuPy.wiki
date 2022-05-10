@@ -26,4 +26,4 @@ we here list further todos ...
 * add AugmentedMPS to API outline
 * check API outline links
 * add tox to requirements_ci.txt
-* make `uitl.create_delta()` computationally more efficient
+* make `util.create_delta()` computationally more efficient
